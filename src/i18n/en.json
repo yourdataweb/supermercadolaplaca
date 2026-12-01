@@ -1,0 +1,210 @@
+{
+  "lang": "en",
+  "locale": "en_GB",
+  "ogLocale": "en_GB",
+  "pathPrefix": "../",
+  "countryName": "Spain",
+  "brand_sub": "Botiga d'alimentació · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "The shop",
+    "s2": "What you'll find",
+    "s3": "How to buy",
+    "s4": "Behind the counter",
+    "s5": "Reviews",
+    "contact": "Contact",
+    "skip": "Skip to main content",
+    "label": "Main navigation"
+  },
+  "hero": {
+    "eyebrow": "Carrer de la Llibertat, 5 · Vilanova i la Geltrú",
+    "title": "Súpermercado la plaça, botiga d'alimentació a Vilanova",
+    "subtitle": "Súpermercado la plaça és botiga d'alimentació a Carrer de la Llibertat, 5, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "ctaPrimary": "Call the shop",
+    "ctaSecondary": "Get directions",
+    "fact1": "Botiga d'alimentació a Vilanova i la Geltrú",
+    "fact2": "Atenció directa",
+    "fact3": "Telèfon de contacte",
+    "viewOnGoogle": "See the Google listing",
+    "photoAlt": "Interior de botiga d'alimentació Súpermercado la plaça",
+    "photoCredit": "Photo"
+  },
+  "about": {
+    "eyebrow": "The shop",
+    "title": "What you need, close to home",
+    "lead": "A neighbourhood supermarket with the everyday product, the fresh produce of the week and service that makes walking in worth it.",
+    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
+    "body2": "Els clients en destaquen el tracte i la claredat. Súpermercado la plaça treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
+    "fact1Label": "On som",
+    "fact1Value": "Carrer de la Llibertat",
+    "fact2Label": "Servei",
+    "fact2Value": "A Vilanova i la comarca",
+    "fact3Label": "Contacte",
+    "fact3Value": "Directe",
+    "fact4Label": "Feina",
+    "fact4Value": "Amb pressupost previ"
+  },
+  "features": {
+    "eyebrow": "What you'll find",
+    "title": "What we do",
+    "lead": "These are the usual services. If yours is not here, ask.",
+    "items": {
+      "p1": {
+        "title": "Fresh produce",
+        "text": "Fruit, vegetables and what changes each week."
+      },
+      "p2": {
+        "title": "Store cupboard",
+        "text": "Preserves, dry goods and drinks for the week."
+      },
+      "p3": {
+        "title": "Butcher counter",
+        "text": "Cut to order, in the cut you ask for."
+      },
+      "p4": {
+        "title": "Bread and bakery",
+        "text": "Today's, without preservatives."
+      },
+      "p5": {
+        "title": "Local produce",
+        "text": "What is made in the area and sold here."
+      },
+      "p6": {
+        "title": "Orders",
+        "text": "If something is missing, it can be ordered."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "How to buy",
+    "title": "Com funciona",
+    "lead": "Trucar, explicar què cal i acordar quan es fa.",
+    "note": "Si és urgent, digues-ho en trucar: es pot prioritzar.",
+    "items": {
+      "s1": {
+        "title": "Truques",
+        "text": "S'explica què necessites i per a quan."
+      },
+      "s2": {
+        "title": "Es concreta",
+        "text": "Es diu què es farà, amb quin cost i quin dia."
+      },
+      "s3": {
+        "title": "Es fa la feina",
+        "text": "Amb el temps acordat i sense sorpreses."
+      },
+      "s4": {
+        "title": "Es revisa",
+        "text": "Es comprova el resultat abans de donar-ho per acabat."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Behind the counter",
+    "title": "El criteri és el servei",
+    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
+    "note": "If you are looking for something specific, ask: it may be in without being on display.",
+    "chip1": "Atenció directa",
+    "chip2": "Pressupost clar",
+    "chip3": "Feina acabada",
+    "chip4": "Seguiment"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What customers say",
+    "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
+    "starsLabel": "{n} out of 5 stars",
+    "reviewsWord": "reviews",
+    "onGoogle": "on Google",
+    "readAll": "Read all reviews",
+    "items": {
+      "r1": {
+        "text": "The owner is incredibly kind and friendly. I highly recommend this place. It's very convenient for picking up packages because it has great hours.",
+        "author": "Marina",
+        "meta": "6 months ago",
+        "stars": "5"
+      },
+      "r2": {
+        "text": "It has everything. The family that runs it is very friendly!",
+        "author": "Javier",
+        "meta": "2 years ago",
+        "stars": "5"
+      },
+      "r3": {
+        "text": "The best supermarket in Vilanova, the guy was very friendly.",
+        "author": "Sandra Jimenez",
+        "meta": "2 years ago",
+        "stars": "5"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Drop by the botiga d'alimentació or call",
+    "lead": "El telèfon és la via més ràpida per resoldre un dubte o demanar hora.",
+    "addressLabel": "Address",
+    "phoneNote": "Direct line to the shop.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Google listing",
+    "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
+    "mapLoad": "Load the map",
+    "mapTitle": "Map showing the shop location",
+    "ctaCall": "Call the shop",
+    "ctaDirections": "Directions",
+    "whatsappCta": "Message on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Botiga d'alimentació a Carrer de la Llibertat, 5, Vilanova i la Geltrú.",
+    "navTitle": "Sections",
+    "contactTitle": "Contact",
+    "legalTitle": "Information",
+    "siteLink": "Google listing",
+    "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
+  },
+  "meta": {
+    "title": "Súpermercado la plaça · Súpermercado la plaça, botiga d'alimentació a Vilanova · Vilanova i la Geltrú",
+    "description": "Botiga d'alimentació a Carrer de la Llibertat, 5, Vilanova i la Geltrú. Súpermercado la plaça, amb atenció directa i telèfon de contacte.",
+    "ogAlt": "Súpermercado la plaça, botiga d'alimentació a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Botiga d'alimentació · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Accept",
+    "reject": "Essentials only",
+    "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
+  },
+  "a11y": {
+    "langSwitch": "Language switch",
+    "menuToggle": "Open the menu"
+  },
+  "offer": {
+    "kicker": "We built it for your business",
+    "title": "You only have to decide whether you want it.",
+    "lead": "",
+    "priceWasLabel": "Building it from scratch",
+    "priceWas": "€800 – 1,800 + maintenance",
+    "priceNowLabel": "With us",
+    "priceNow": "€120",
+    "priceNowNote": "a year + VAT",
+    "priceEquiv": "That is €10 a month, all included.",
+    "features": [
+      "Three languages: Catalan, Spanish and English",
+      "Ready for Google and for AI assistants",
+      "Your real Google reviews, already in place",
+      "Built for phone, tablet and desktop"
+    ],
+    "until": "Online until",
+    "days": "{n} days left",
+    "cta": "I'll take it",
+    "ctaPhone": "Call and keep it",
+    "ctaMail": "Write and keep it",
+    "contact": "Talk to someone on the team",
+    "call": "Call us",
+    "close": "Close",
+    "pill": "What is this website?",
+    "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
+    "termsLabel": "Terms",
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+  }
+}
