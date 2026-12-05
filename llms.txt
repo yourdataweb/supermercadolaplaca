@@ -1,6 +1,6 @@
 # Súpermercado la plaça
 
-> Botiga d'alimentació a Carrer de la Llibertat, 5, Vilanova i la Geltrú. Súpermercado la plaça, amb atenció directa i telèfon de contacte.
+> Botiga d'alimentació a Carrer de la Llibertat, 5, , Vilanova i la Geltrú. Súpermercado la plaça, amb atenció directa i telèfon de contacte.
 
 Botiga d'alimentació · Vilanova i la Geltrú.
 
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://supermercadolaplaca.vilanovailageltru.info/) — default
-- [Español](https://supermercadolaplaca.vilanovailageltru.info/es/)
-- [English](https://supermercadolaplaca.vilanovailageltru.info/en/)
+- [Català](https://supermercado-la-placa.vilanovailageltru.info/) — default
+- [Español](https://supermercado-la-placa.vilanovailageltru.info/es/)
+- [English](https://supermercado-la-placa.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://supermercadolaplaca.vilanovailageltru.info
-- Sitemap: https://supermercadolaplaca.vilanovailageltru.info/sitemap.xml
+- Home: https://supermercado-la-placa.vilanovailageltru.info
+- Sitemap: https://supermercado-la-placa.vilanovailageltru.info/sitemap.xml

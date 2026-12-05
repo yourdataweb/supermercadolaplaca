@@ -18,7 +18,7 @@
   "hero": {
     "eyebrow": "Carrer de la Llibertat, 5 · Vilanova i la Geltrú",
     "title": "Súpermercado la plaça, botiga d'alimentació a Vilanova",
-    "subtitle": "Súpermercado la plaça és botiga d'alimentació a Carrer de la Llibertat, 5, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "subtitle": "Súpermercado la plaça és botiga d'alimentació a Carrer de la Llibertat, 5, , a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
     "ctaPrimary": "Trucar a la botiga",
     "ctaSecondary": "Com arribar-hi",
     "fact1": "Botiga d'alimentació a Vilanova i la Geltrú",
@@ -154,7 +154,7 @@
     "whatsappCta": "Escriure per WhatsApp"
   },
   "footer": {
-    "tagline": "Botiga d'alimentació a Carrer de la Llibertat, 5, Vilanova i la Geltrú.",
+    "tagline": "Botiga d'alimentació a Carrer de la Llibertat, 5, , Vilanova i la Geltrú.",
     "navTitle": "Seccions",
     "contactTitle": "Contacte",
     "legalTitle": "Informació",
@@ -163,7 +163,7 @@
   },
   "meta": {
     "title": "Súpermercado la plaça · Súpermercado la plaça, botiga d'alimentació a Vilanova · Vilanova i la Geltrú",
-    "description": "Botiga d'alimentació a Carrer de la Llibertat, 5, Vilanova i la Geltrú. Súpermercado la plaça, amb atenció directa i telèfon de contacte.",
+    "description": "Botiga d'alimentació a Carrer de la Llibertat, 5, , Vilanova i la Geltrú. Súpermercado la plaça, amb atenció directa i telèfon de contacte.",
     "ogAlt": "Súpermercado la plaça, botiga d'alimentació a Vilanova i la Geltrú"
   },
   "brand": {
@@ -188,7 +188,7 @@
     "priceNowLabel": "Amb nosaltres",
     "priceNow": "120 €",
     "priceNowNote": "l'any + IVA",
-    "priceEquiv": "Són 10 € al mes, tot inclòs.",
+    "priceEquiv": "",
     "features": [
       "Tres idiomes: català, castellà i anglès",
       "Preparada per a Google i per als assistents d'IA",
@@ -206,6 +206,6 @@
     "pill": "Què passa amb aquesta web?",
     "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
     "termsLabel": "Condicions",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }

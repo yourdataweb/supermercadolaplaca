@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://supermercadolaplaca.vilanovailageltru.info/sitemap.xml
+Sitemap: https://supermercado-la-placa.vilanovailageltru.info/sitemap.xml
